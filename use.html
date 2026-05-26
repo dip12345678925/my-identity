@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Button Design</title>
+  <style>
+    .bt{
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        height: 20vw;
+    }
+    .btn {
+      background-color: #4CAF50; /* Green */
+      border: none;
+      justify-content: center;
+      color: white;
+      padding: 12px 24px;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+
+    }
+
+    .btn:hover {
+      background-color: #45a049;
+      transform: scale(1.05);
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .btn:active {
+      transform: scale(0.95);
+    }
+  </style>
+</head>
+<body>
+  <section class="bt">
+    <a href="email.html">
+<button class="btn">Click Me</button>
+    </a>
+  </section>
+</body>
+</html>
